@@ -8,6 +8,7 @@ import { Toaster } from "react-hot-toast";
 import Contact from "./pages/Contact";
 import Post from "./pages/Post";
 import SinglePost from "./pages/SinglePost";
+import SinglesPostsComments from "./pages/SinglesPostComments";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/post" element={<Post />} />
         <Route path="/post/:id" element={<SinglePost />} />
+        <Route path="/post/:id/comments" element={<SinglesPostsComments />} />
         <Route path="/signin" element={<Form />} />
       </Routes>
     </BrowserRouter>
